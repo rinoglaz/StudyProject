@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu05.unity
+    guid: bc7f33fc0a6c5efe9582c0ea2c826dfe
+  - enabled: 1
+    path: Assets/Scenes/Lab05.unity
+    guid: 27763860ef1bfdfed3023d193029b851
+  - enabled: 1
     path: Assets/Scenes/MainMenu04.unity
     guid: c1b2c51a5ab8a6ba5a96ba19c8f69dcb
   - enabled: 1
@@ -18,7 +24,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Lab03.unity
     guid: e73ffec9228fb2a9b42ebd9502654d15
   - enabled: 1
-    path: Assets/Scenes/Lab02.unity
+    path: "Assets/Scenes/2 \u041B\u0410\u0411\u0410.unity"
     guid: df1237cfd31f35fc8dba189729c22e85
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
